@@ -1,0 +1,4 @@
+./VcfFuncs.TEST.pl \
+comparing_genotype_of_vcfs.INPUT1 \
+M76611 \
+4
